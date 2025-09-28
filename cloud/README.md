@@ -1,0 +1,9 @@
+# IoT Sensor Data Quality Pipeline
+
+## Project Overview
+
+In a large-scale industrial manufacturing environment, a company relies on thousands of IoT sensors deployed across machinery to monitor critical metrics such as temperature, vibration, and pressure for real-time predictive maintenance. These sensors generate high-velocity JSON data, ingested via AWS IoT Core, but the company faces significant challenges due to inconsistent data quality. Issues like missing readings, outliers from malfunctioning sensors, inconsistent data formats across device types, and occasional data duplication lead to unreliable anomaly detection and false maintenance alerts. This results in unplanned downtime, unnecessary maintenance costs, and reduced operational efficiency, costing the company millions annually in lost productivity and equipment failures.
+
+## Problem
+
+The IoT Sensor Data Quality Pipeline must address the issue of inconsistent and unreliable sensor data by building a scalable, cloud-based pipeline on AWS and Databricks. The pipeline needs to ingest real-time JSON data, transform it into Delta format for efficient processing, and apply rigorous data quality checks using the Write-Audit-Publish (WAP) pattern between the Silver and Gold layers to ensure only validated data is used for predictive maintenance analytics. The solution should leverage DBT for standardized transformations and Great Expectations for robust data validation, delivering reliable insights through Amazon QuickSight dashboards to minimize downtime, optimize maintenance schedules, and enhance operational efficiency in the manufacturing process.
